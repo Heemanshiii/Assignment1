@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Two-Column Layout</title>
+    <style>
+        .container {
+            display: flex;
+            max-width: 800px;
+            margin: 40px auto;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .left {
+            flex: 1;
+            padding: 32px;
+            background: #f9f9f9;
+            font-family: Arial, sans-serif;
+        }
+        .right {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+        }
+        .right img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <h2>Welcome to The Morry Suite</h2>
+            <p>
+                Experience comfort and elegance at our centrally located hotel, where modern design meets warm hospitality. Enjoy spacious rooms, gourmet dining, and easy access to top attractions—perfect for both business and leisure travelers.
+            </p>
+        </div>
+        <div class="right">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.VbFRthNVQb_aYeLt-OdQ0QHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sample Image">
+        </div>
+    </div>
+</body>
+</html>
